@@ -1,0 +1,10 @@
+target/
+*.class
+*.log
+*.war
+.idea/
+.vscode/
+.env
+*.pem
+*.key
+credentials.xml
