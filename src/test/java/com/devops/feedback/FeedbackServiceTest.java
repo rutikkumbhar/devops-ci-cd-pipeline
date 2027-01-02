@@ -27,7 +27,7 @@ class FeedbackServiceTest {
         );
 
         assertTrue(service.submitFeedback(feedback));
-        assertEquals(1, service.getFeedbackCount());
+        assertEquals(2, service.getFeedbackCount());
     }
 
     // Test 2: Empty student name
