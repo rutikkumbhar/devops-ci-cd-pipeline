@@ -24,7 +24,7 @@ public class HealthServlet extends HttpServlet {
         response.getWriter().write(
             "{\"status\":\"UP\","
             + "\"application\":\"student-feedback-portal\","
-            + "\"version\":\"1.0.0\"}"
+            + "\"version\":\"1.0.1\"}"
         );
     }
 }

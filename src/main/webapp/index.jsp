@@ -22,7 +22,7 @@
             Student Feedback Portal
         </div>
 
-        <span class="version">Version 1.0.0</span>
+        <span class="version">Version 1.0.1</span>
     </header>
 
     <main class="container">
